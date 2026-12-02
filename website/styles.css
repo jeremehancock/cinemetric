@@ -434,9 +434,9 @@ h1 { font-size: clamp(2.6rem, 7.5vw, 5.4rem); font-weight: 900; letter-spacing: 
 
 /* ---------- Support ---------- */
 /* ---------- More from tvtime.dev ---------- */
-/* The other projects as a row of equal cards, one line of tag text each so they stay the same height. */
+/* The other projects as equal cards, two by two, one line of tag text each so they stay the same height. */
 .family-section { padding-top: 20px; }
-.family { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.family { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .family-card {
   display: flex; align-items: center; gap: 16px; padding: 22px; height: 100%;
   background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
@@ -447,7 +447,7 @@ h1 { font-size: clamp(2.6rem, 7.5vw, 5.4rem); font-weight: 900; letter-spacing: 
 .family-name { display: block; font-weight: 700; font-size: 1.1rem; line-height: 1.3; }
 .family-tag { display: block; color: var(--muted); font-size: .94rem; }
 .family-note { margin: 26px 0 0; color: var(--muted); }
-@media (max-width: 1060px) { .family { grid-template-columns: 1fr; } }
+@media (max-width: 700px) { .family { grid-template-columns: 1fr; } }
 
 .support-section { padding-top: 20px; }
 .support {

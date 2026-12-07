@@ -86,7 +86,10 @@ q { quotes: "\201C" "\201D"; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.01em; }
 .brand:hover { color: var(--text); }
-.brand-mark { width: 30px; height: 30px; }
+.brand-mark { width: 30px; height: 30px; background: #15171a; border-radius: 22%; }
+/* Family ring (same as the CLIX site): the logo squares are nearly the page's
+   own dark color, so a thin light edge and a soft shadow lift them off it. */
+.brand-mark, .family-card img { box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 6px 16px rgba(0, 0, 0, .35); }
 .nav { display: flex; align-items: center; gap: 4px; }
 .nav a {
   color: var(--muted); text-decoration: none; font-weight: 600; font-size: .95rem;

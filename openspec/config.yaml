@@ -14,6 +14,8 @@ context: |
     - README.md: how users install and set up Cinemetric, plus the Roadmap section (open items
       and ideas only; finished work is described by the specs).
     - SECURITY.md: a short summary for users that links to openspec/specs/security/spec.md.
+    - CLAUDE.md: a short summary for Claude when working on this repo: the rules that are expensive
+      to get wrong, and where to read the rest. The specs win if they ever disagree.
 
   Plain, friendly English for anything a user reads. Version bumps touch every script's VERSION,
   plugin.json and marketplace.json together.
